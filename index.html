@@ -1,0 +1,1087 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Opération Hotte Pleine</title>
+<meta name="description" content="Ma liste de Noël 2026, rangée par rayon, avec les photos, les prix et les bons liens.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Opération Hotte Pleine">
+<meta property="og:description" content="Ma liste de Noël 2026, rangée par rayon, avec les photos, les prix et les bons liens.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://alinoequinquet-code.github.io/liste-noel/">
+<meta property="og:image" content="https://alinoequinquet-code.github.io/liste-noel/img/clavier.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%81%3C/text%3E%3C/svg%3E">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap">
+<style>
+/* Mise en page : catalogue de jouets. Bandeau sapin enneigé en tête, ticket de caisse en récap, puis des rayons de cartes-étiquettes. */
+:root {
+  --bg: #EDF2EE;
+  --surface: #FFFFFF;
+  --ink: #15261D;
+  --muted: #54675B;
+  --line: #D2DDD5;
+  --fir: #134330;
+  --fir-ink: #F4F8F3;
+  --fir-soft: #B9D3C3;
+  --ribbon: #CC3527;
+  --ribbon-ink: #FFFFFF;
+  --gold: #E5AE2F;
+  --tag: #FFE6A0;
+  --tag-ink: #3A2903;
+  --photo: #FFFFFF;
+  --snow: rgba(255, 255, 255, 0.75);
+  --shadow: 0 1px 2px rgba(21, 38, 29, 0.06), 0 8px 24px -12px rgba(21, 38, 29, 0.18);
+
+  --font-display: "Bagel Fat One", "Arial Rounded MT Bold", "Trebuchet MS", system-ui, sans-serif;
+  --font-body: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --step--1: 0.85rem;
+  --step-0: 1rem;
+  --step-1: 1.2rem;
+  --step-2: 1.55rem;
+  --step-3: clamp(1.9rem, 4vw, 2.6rem);
+  --step-4: clamp(2.7rem, 8.5vw, 5.6rem);
+  --radius: 14px;
+  --maxw: 1180px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0C1712;
+    --surface: #15241C;
+    --ink: #E7F0EA;
+    --muted: #9BB1A3;
+    --line: #26392E;
+    --fir: #0F3524;
+    --fir-ink: #F1F6F2;
+    --fir-soft: #A9C7B5;
+    --ribbon: #FF6B57;
+    --ribbon-ink: #1A0602;
+    --gold: #F2C14E;
+    --tag: #F2C14E;
+    --tag-ink: #2A1D00;
+    --photo: #F3F4F1;
+    --snow: rgba(255, 255, 255, 0.6);
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 10px 28px -14px rgba(0, 0, 0, 0.7);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0C1712;
+  --surface: #15241C;
+  --ink: #E7F0EA;
+  --muted: #9BB1A3;
+  --line: #26392E;
+  --fir: #0F3524;
+  --fir-ink: #F1F6F2;
+  --fir-soft: #A9C7B5;
+  --ribbon: #FF6B57;
+  --ribbon-ink: #1A0602;
+  --gold: #F2C14E;
+  --tag: #F2C14E;
+  --tag-ink: #2A1D00;
+  --photo: #F3F4F1;
+  --snow: rgba(255, 255, 255, 0.6);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 10px 28px -14px rgba(0, 0, 0, 0.7);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--step-0);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+
+.wrap {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+/* ---------- Bandeau ---------- */
+.hero {
+  position: relative;
+  background: var(--fir);
+  color: var(--fir-ink);
+  overflow: hidden;
+}
+.hero canvas {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+}
+.hero .wrap {
+  position: relative;
+  padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(2.5rem, 5vw, 3.75rem);
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+@media (min-width: 900px) {
+  .hero .wrap { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+}
+.dossier {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fir-soft);
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--step-4);
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+  margin-top: 0.9rem;
+}
+.hero h1 .gold { color: var(--gold); }
+.hero .lede {
+  margin-top: 1.25rem;
+  font-size: var(--step-1);
+  max-width: 34ch;
+  color: var(--fir-ink);
+  opacity: 0.92;
+}
+.stats {
+  margin-top: 1.75rem;
+  display: flex; flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0; list-style: none;
+}
+.stats li {
+  border: 1.5px solid color-mix(in srgb, var(--fir-ink) 30%, transparent);
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.stats b { font-family: var(--font-mono); color: var(--gold); font-weight: 700; }
+
+/* Certificat de sagesse */
+.certif {
+  position: relative;
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.5rem 1.35rem;
+  outline: 2px dashed var(--line);
+  outline-offset: -10px;
+  box-shadow: 0 20px 40px -20px rgba(0, 0, 0, 0.5);
+  transform: rotate(1.2deg);
+  max-width: 440px;
+}
+.certif-k {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.certif-v {
+  font-family: var(--font-display);
+  font-size: var(--step-3);
+  line-height: 1.05;
+  margin-top: 0.4rem;
+}
+.certif-v sup { font-family: var(--font-body); font-size: 0.45em; color: var(--ribbon); }
+.gauge {
+  margin-top: 1rem;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+.gauge span {
+  display: block; height: 100%; width: 94%;
+  background: repeating-linear-gradient(-45deg, var(--ribbon) 0 8px, color-mix(in srgb, var(--ribbon) 70%, var(--surface)) 8px 16px);
+  border-radius: 999px;
+}
+.gauge-l {
+  display: flex; justify-content: space-between;
+  margin-top: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.gauge-l b { color: var(--ink); }
+.certif-note { margin-top: 0.9rem; font-size: 0.9rem; color: var(--muted); }
+.stamp {
+  position: absolute;
+  right: 0.9rem; top: 0.9rem;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ribbon);
+  border: 2.5px solid var(--ribbon);
+  border-radius: 6px;
+  padding: 0.2rem 0.5rem;
+  transform: rotate(-12deg);
+  opacity: 0.85;
+}
+
+/* ---------- Règlement + ticket ---------- */
+.intro {
+  padding-block: clamp(2.5rem, 5vw, 4rem) 0;
+}
+.intro .wrap {
+  display: grid;
+  gap: 2.5rem;
+}
+@media (min-width: 900px) {
+  .intro .wrap { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: start; }
+}
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ribbon);
+  font-weight: 700;
+}
+.intro h2, .rayon-head h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--step-3);
+  line-height: 1.05;
+  margin-top: 0.35rem;
+}
+.rules {
+  list-style: none; padding: 0; margin: 1.5rem 0 0;
+  display: grid; gap: 1rem;
+}
+.rules li {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+  max-width: 62ch;
+}
+.rules li:last-child { border-bottom: 0; }
+.rules .art {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  font-weight: 700;
+  color: var(--muted);
+  padding-top: 0.15rem;
+}
+@media (max-width: 480px) {
+  .rules li { grid-template-columns: 1fr; gap: 0.2rem; }
+}
+
+.receipt-wrap { filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.14)); }
+.receipt {
+  position: relative;
+  background: var(--surface);
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  padding: 1.5rem 1.4rem 1.25rem;
+  border-radius: 6px 6px 0 0;
+  font-variant-numeric: tabular-nums;
+}
+.receipt::after {
+  content: "";
+  position: absolute; left: 0; right: 0; bottom: -10px;
+  height: 10px;
+  background: conic-gradient(from -45deg at bottom, var(--surface) 90deg, transparent 0) 0 0 / 20px 100%;
+}
+.receipt h3 {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  text-align: center;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.receipt .sub { text-align: center; color: var(--muted); font-size: 0.78rem; margin-top: 0.2rem; }
+.receipt ul { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.3rem; }
+.line {
+  display: flex; align-items: baseline; gap: 0.4rem;
+}
+.line a { text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.line a:hover { text-decoration: underline; }
+.line .dots { flex: 1; border-bottom: 1.5px dotted var(--muted); opacity: 0.5; transform: translateY(-3px); min-width: 1rem; }
+.line .p { white-space: nowrap; }
+.receipt hr { border: 0; border-top: 1.5px dashed var(--line); margin: 0.9rem 0; }
+.line.total { font-weight: 700; font-size: 0.95rem; }
+.line.promo .p { color: var(--ribbon); font-weight: 700; }
+.receipt .pay { margin-top: 0.9rem; text-align: center; color: var(--muted); font-size: 0.78rem; }
+.barcode {
+  margin: 0.9rem auto 0;
+  height: 34px; width: 70%;
+  background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 4px, var(--ink) 4px 5px, transparent 5px 8px, var(--ink) 8px 11px, transparent 11px 13px);
+  opacity: 0.85;
+}
+
+/* ---------- Filtre ---------- */
+.filter-bar {
+  padding-block: clamp(2.5rem, 5vw, 3.5rem) 0;
+}
+.filter-bar .wrap {
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: 0.75rem 1rem;
+}
+.filter-label { font-weight: 700; }
+.filter { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.filter button {
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.filter button:hover { border-color: var(--ink); }
+.filter button[aria-pressed="true"] {
+  background: var(--fir);
+  border-color: var(--fir);
+  color: var(--fir-ink);
+}
+.count { color: var(--muted); font-size: 0.92rem; }
+
+/* ---------- Rayons ---------- */
+.rayon { padding-block: clamp(2.5rem, 5vw, 3.75rem) 0; }
+.rayon-head { display: grid; gap: 0.5rem; max-width: 62ch; }
+.rayon-head p { color: var(--muted); font-size: 1.05rem; margin-top: 0.4rem; }
+.grid { display: grid; gap: 1.25rem; margin-top: 1.5rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 640px) { .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1080px) { .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 820px) { .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 820px) { .grid-duo { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.grid .span-all { grid-column: 1 / -1; }
+
+.gift {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex; flex-direction: column;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.photo {
+  position: relative;
+  background: var(--photo);
+  aspect-ratio: 4 / 3;
+  max-width: 100%;
+  display: grid; place-items: center;
+  padding: 1.1rem;
+  border-bottom: 1px solid var(--line);
+}
+.photo img {
+  position: absolute;
+  inset: 1.1rem;
+  width: calc(100% - 2.2rem);
+  height: calc(100% - 2.2rem);
+  object-fit: contain;
+  display: block;
+}
+.gift:hover .photo img { animation: shake 0.6s ease-in-out; }
+@keyframes shake {
+  0%, 100% { transform: rotate(0); }
+  20% { transform: rotate(-3deg); }
+  40% { transform: rotate(2.5deg); }
+  60% { transform: rotate(-1.5deg); }
+  80% { transform: rotate(1deg); }
+}
+.tag {
+  position: absolute;
+  top: 0.85rem; right: 0.85rem;
+  background: var(--tag);
+  color: var(--tag-ink);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 0.3rem 0.7rem 0.3rem 1.35rem;
+  border-radius: 4px 8px 8px 4px;
+  transform: rotate(5deg);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.tag::before {
+  content: "";
+  position: absolute; left: 0.5rem; top: 50%;
+  width: 7px; height: 7px; margin-top: -3.5px;
+  border-radius: 50%;
+  background: var(--photo);
+  box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--tag-ink) 35%, transparent);
+}
+.example {
+  position: absolute; left: 0.85rem; bottom: 0.85rem;
+  background: var(--ink); color: var(--surface);
+  font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  padding: 0.2rem 0.5rem; border-radius: 4px;
+}
+.body {
+  padding: 1.15rem 1.2rem 1.25rem;
+  display: flex; flex-direction: column;
+  gap: 0.75rem;
+  flex: 1;
+}
+.brand {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.gift h3 {
+  font-family: var(--font-body);
+  font-weight: 800;
+  font-size: var(--step-1);
+  line-height: 1.2;
+  margin-top: -0.4rem;
+}
+.why { font-size: 0.98rem; }
+.spec {
+  background: var(--bg);
+  border-radius: 10px;
+  padding: 0.6rem 0.75rem;
+  font-size: 0.9rem;
+}
+.spec b {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ribbon);
+  margin-bottom: 0.1rem;
+}
+.spec ul { margin: 0.2rem 0 0; padding-left: 1.1rem; }
+.wrapmeter { font-size: 0.88rem; color: var(--muted); }
+.wrapmeter .k { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; font-weight: 600; color: var(--ink); }
+.boxes { display: inline-flex; gap: 3px; }
+.boxes i {
+  width: 14px; height: 14px; border-radius: 3px;
+  border: 1.5px solid var(--line);
+  background: transparent;
+}
+.boxes i.on { background: var(--ribbon); border-color: var(--ribbon); }
+.wrapmeter p { margin-top: 0.15rem; }
+.envie { display: flex; align-items: center; flex-wrap: wrap; gap: 0.3rem 0.55rem; font-size: 0.88rem; }
+.envie .k { font-weight: 600; color: var(--ink); }
+.envie .lbl { color: var(--muted); }
+.hearts, .mini { display: inline-flex; gap: 2px; color: var(--ribbon); }
+.hearts svg { width: 17px; height: 17px; display: block; }
+.mini svg { width: 11px; height: 11px; display: block; }
+.hearts svg.off, .mini svg.off { color: var(--muted); opacity: 0.3; }
+.line .mini { flex: none; }
+.actions { margin-top: auto; padding-top: 0.25rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.btn {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  background: var(--ribbon);
+  color: var(--ribbon-ink);
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  transition: transform 0.15s;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn.ghost {
+  background: transparent; color: var(--ink);
+  border: 1.5px solid var(--line);
+}
+.btn.ghost:hover { border-color: var(--ink); }
+.btn svg { width: 14px; height: 14px; }
+
+/* Carte horizontale */
+@media (min-width: 760px) {
+  .gift.wide { flex-direction: row; }
+  .gift.wide .photo { flex: 0 0 44%; aspect-ratio: auto; min-height: 340px; border-bottom: 0; border-right: 1px solid var(--line); }
+  .gift.wide .body { padding: 1.6rem 1.7rem; }
+}
+
+/* Accessoires SKÅDIS */
+.acc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+@media (min-width: 760px) { .acc-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.acc {
+  display: flex; flex-direction: column;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+  background: var(--surface);
+  transition: border-color 0.15s;
+}
+.acc:hover { border-color: var(--ink); }
+.acc img { aspect-ratio: 1; width: 100%; object-fit: contain; background: var(--photo); padding: 0.5rem; display: block; }
+.acc span { padding: 0.5rem 0.65rem 0.6rem; font-size: 0.88rem; font-weight: 600; line-height: 1.3; }
+.acc small { display: block; font-family: var(--font-mono); font-weight: 700; color: var(--ribbon); font-size: 0.82rem; margin-top: 0.15rem; }
+.acc-head { display: grid; gap: 0.75rem; }
+@media (min-width: 760px) {
+  .acc-card .body { padding: 1.5rem 1.6rem; }
+  .acc-head { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+}
+
+/* Gros lot */
+.pot {
+  display: flex; gap: 0.75rem; align-items: center;
+  background: color-mix(in srgb, var(--gold) 22%, var(--surface));
+  border-radius: 10px;
+  padding: 0.7rem 0.85rem;
+  font-size: 0.92rem;
+}
+.pot .math { font-family: var(--font-mono); font-weight: 700; white-space: nowrap; }
+
+/* ---------- Pied ---------- */
+footer {
+  margin-top: clamp(3rem, 6vw, 5rem);
+  background: var(--fir);
+  color: var(--fir-ink);
+}
+footer .wrap {
+  padding-block: 2.5rem;
+  display: grid; gap: 0.75rem;
+}
+footer .big {
+  font-family: var(--font-display);
+  font-size: var(--step-2);
+  line-height: 1.15;
+  max-width: 30ch;
+}
+footer .small { color: var(--fir-soft); font-size: 0.88rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .gift:hover .photo img { animation: none; }
+  .btn, .filter button { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <p class="dossier">Dossier n° 2026-12-25 · Destination : Pôle Nord · Copie à la famille</p>
+      <h1>Opération <span class="gold">Hotte</span> Pleine</h1>
+      <p class="lede">Ma liste de Noël 2026, rangée par rayon, avec les photos, les prix et les bons liens. Tout est fait pour que vous trouviez vite, sans vous tromper de modèle.</p>
+      <ul class="stats">
+        <li><b>15</b> idées</li>
+        <li><b>0</b> paire de chaussettes</li>
+      </ul>
+    </div>
+    <aside class="certif" aria-label="Certificat de sagesse">
+      <span class="stamp">Validé</span>
+      <p class="certif-k">Certificat de sagesse · 2026</p>
+      <p class="certif-v">Très sage<sup>*</sup></p>
+      <div class="gauge" role="img" aria-label="Sagesse : 94 pour cent"><span></span></div>
+      <p class="gauge-l"><span>Sagesse <b>94&nbsp;%</b></span><span>Seuil requis 80&nbsp;%</span></p>
+      <p class="certif-note">* Les 6&nbsp;% manquants sont en cours d'examen par le service juridique du Pôle Nord. Aucune poursuite n'est envisagée.</p>
+    </aside>
+  </div>
+</header>
+
+<section class="intro">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">À lire avant d'acheter</p>
+      <h2>Règlement intérieur</h2>
+      <ol class="rules">
+        <li><span class="art">Article 1</span><p>Avant d'acheter, prévenez les autres (groupe de la famille, texto, pigeon voyageur). Recevoir trois claviers, c'est drôle cinq minutes.</p></li>
+        <li><span class="art">Article 2</span><p>Les liens mènent au modèle exact. Quand une couleur ou une taille est précisée, c'est que j'y tiens vraiment.</p></li>
+        <li><span class="art">Article 3</span><p>Les gros cadeaux (la montre, la lampe, le fauteuil, la platine) se prêtent très bien à un cadeau à plusieurs. Les cotisations sont ouvertes.</p></li>
+        <li><span class="art">Article 4</span><p>Un ticket cadeau est toujours bienvenu. Les chaussettes ne sont pas acceptées comme moyen de paiement.</p></li>
+        <li><span class="art">Article 5</span><p>Les cœurs marquent mes trois plus grosses envies : le clavier, la souris et le fauteuil. Si vous hésitez, commencez par là.</p></li>
+      </ol>
+    </div>
+
+    <div class="receipt-wrap">
+      <div class="receipt">
+        <h3>Le récap express</h3>
+        <p class="sub">Pour les gens pressés · coups de cœur en premier</p>
+        <ul>
+          <li class="line"><a href="#clavier">Clavier F75 Max</a><span class="dots"></span><span class="mini" data-level="4"></span><span class="p">×1</span></li>
+          <li class="line"><a href="#souris">Souris LOFREE Touch</a><span class="dots"></span><span class="mini" data-level="4"></span><span class="p">×1</span></li>
+          <li class="line"><a href="#fauteuil">Fauteuil DYVLINGE</a><span class="dots"></span><span class="mini" data-level="4"></span><span class="p">×1</span></li>
+          <li class="line"><a href="#tapis">Tapis de découpe</a><span class="dots"></span><span class="p">×1</span></li>
+          <li class="line"><a href="#screenbar">Lampe ScreenBar Halo 2</a><span class="dots"></span><span class="p">×1</span></li>
+          <li class="line"><a href="#skadis">Panneau SKÅDIS</a><span class="dots"></span><span class="p">×1</span></li>
+          <li class="line"><a href="#tableau">Tableau blanc 90×60</a><span class="dots"></span><span class="p">×1</span></li>
+          <li class="line"><a href="#trousses">Petites trousses</a><span class="dots"></span><span class="p">×2</span></li>
+          <li class="line"><a href="#mosslanda">Tablette MOSSLANDA</a><span class="dots"></span><span class="p">×1</span></li>
+          <li class="line"><a href="#accessoires">Accessoires SKÅDIS</a><span class="dots"></span><span class="p">à volonté</span></li>
+          <li class="line"><a href="#montre">Montre automatique</a><span class="dots"></span><span class="p">×1</span></li>
+          <li class="line"><a href="#pantalon">Pantalon Nike Solo Fleece</a><span class="dots"></span><span class="p">×1</span></li>
+          <li class="line"><a href="#sacoche">Sacoche Tommy Hilfiger</a><span class="dots"></span><span class="p">×1</span></li>
+          <li class="line"><a href="#platine">Platine vinyle</a><span class="dots"></span><span class="p">×1</span></li>
+          <li class="line"><a href="#enceintes">Enceintes Edifier</a><span class="dots"></span><span class="p">×1</span></li>
+        </ul>
+        <hr>
+        <ul>
+          <li class="line total"><span>TOTAL (tout, tout, tout)</span><span class="dots"></span><span class="p">Surprise !</span></li>
+          <li class="line promo"><span>Remise famille</span><span class="dots"></span><span class="p">−100 %</span></li>
+        </ul>
+        <p class="pay">Moyens de paiement acceptés : l'amour,<br>les câlins et la carte bleue.</p>
+        <div class="barcode" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<nav class="filter-bar" aria-label="Filtrer par budget">
+  <div class="wrap">
+    <span class="filter-label">Votre budget :</span>
+    <div class="filter" role="group">
+      <button type="button" id="f-all" data-f="all" aria-pressed="true">Tout voir</button>
+      <button type="button" id="f-petit" data-f="petit" aria-pressed="false">Moins de 20 €</button>
+      <button type="button" id="f-moyen" data-f="moyen" aria-pressed="false">20 à 100 €</button>
+      <button type="button" id="f-gros" data-f="gros" aria-pressed="false">Plus de 100 €</button>
+    </div>
+    <span class="count" id="count" aria-live="polite">15 cadeaux affichés</span>
+  </div>
+</nav>
+
+<main>
+  <!-- RAYON BUREAU -->
+  <section class="rayon" id="rayon-bureau">
+    <div class="wrap">
+      <div class="rayon-head">
+        <p class="eyebrow">Rayon</p>
+        <h2>Le bureau de compétition</h2>
+        <p>Objectif : un poste de travail tellement agréable que je n'aurai plus aucune excuse pour procrastiner. J'en trouverai d'autres, mais l'intention est là.</p>
+      </div>
+      <div class="grid grid-3">
+
+        <article class="gift" id="clavier" data-budget="moyen" data-envie="4">
+          <div class="photo">
+            <img src="img/clavier.jpg" alt="Clavier mécanique noir EPOMAKER x Aula F75 Max avec petit écran couleur" loading="lazy">
+            <span class="tag">79,99 €</span>
+          </div>
+          <div class="body">
+            <p class="brand">EPOMAKER × Aula</p>
+            <h3>Clavier mécanique F75 Max</h3>
+            <div class="envie"><span class="k">Niveau d'envie</span><span class="hearts" data-level="4"></span><span class="lbl">Très, très envie</span></div>
+            <p class="why">Sans fil, avec un petit écran couleur et une molette de volume. Le cliquetis des touches donne l'impression de travailler deux fois plus vite. Personne n'a vérifié si c'est vrai, et je ne compte pas le faire.</p>
+            <p class="spec"><b>Le modèle exact</b>Coloris noir, switchs « Reaper ». Prenez celui du lien, pas un cousin.</p>
+            <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="2"></span></div><p>C'est une boîte. Facile.</p></div>
+            <div class="actions"><a class="btn" href="https://www.amazon.fr/dp/B0DPWX3WTL?smid=A3HP0FRFJKEHYA&amp;th=1" target="_blank" rel="noopener">Voir sur Amazon</a></div>
+          </div>
+        </article>
+
+        <article class="gift" id="souris" data-budget="moyen" data-envie="4">
+          <div class="photo">
+            <img src="img/souris.jpg" alt="Souris sans fil LOFREE Touch rose et blanche" loading="lazy">
+            <span class="tag">64,00 €</span>
+          </div>
+          <div class="body">
+            <p class="brand">LOFREE</p>
+            <h3>Souris sans fil Touch</h3>
+            <div class="envie"><span class="k">Niveau d'envie</span><span class="hearts" data-level="4"></span><span class="lbl">Très, très envie</span></div>
+            <p class="why">Elle a un mini écran OLED qui affiche la sensibilité et la batterie. Oui, encore un écran. Mon bureau commence à ressembler à un cockpit d'avion, et c'est exactement le plan. Elle fonctionne même sur une table en verre.</p>
+            <p class="spec"><b>Le modèle exact</b>Coloris « Tofu », celui de la photo et du lien.</p>
+            <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="1"></span></div><p>Tient dans une chaussette. Ce n'est pas une invitation.</p></div>
+            <div class="actions"><a class="btn" href="https://www.amazon.fr/dp/B0DDLG97SD" target="_blank" rel="noopener">Voir sur Amazon</a></div>
+          </div>
+        </article>
+
+        <article class="gift" id="tapis" data-budget="moyen">
+          <div class="photo">
+            <img src="img/tapis.jpg" alt="Exemple de grand tapis de découpe quadrillé, une face verte et une face noire" loading="lazy">
+            <span class="tag">~80 €</span>
+            <span class="example">Exemple</span>
+          </div>
+          <div class="body">
+            <p class="brand">Modèle libre</p>
+            <h3>Un grand tapis de découpe auto-cicatrisant</h3>
+            <p class="why">Il recouvre tout le bureau et se referme tout seul quand on le coupe au cutter. J'aimerais en dire autant de moi le lundi matin. Pas de marque imposée, mais deux conditions non négociables.</p>
+            <div class="spec"><b>Les prérequis</b>
+              <ul>
+                <li>Taille : au moins 100 × 70 cm</li>
+                <li>Pas moche. Le jury sera intraitable.</li>
+              </ul>
+            </div>
+            <div class="wrapmeter" style="margin-top:auto"><div class="k">Difficulté d'emballage <span class="boxes" data-level="5"></span></div><p>Il fait la taille d'une porte. Prévoyez le rouleau entier.</p></div>
+          </div>
+        </article>
+
+        <article class="gift wide span-all" id="screenbar" data-budget="gros">
+          <div class="photo">
+            <img src="img/screenbar.jpg" alt="Lampe d'écran BenQ ScreenBar Halo 2 grise avec sa télécommande ronde sans fil" loading="lazy">
+            <span class="tag">152,15 €</span>
+          </div>
+          <div class="body">
+            <p class="brand">BenQ</p>
+            <h3>Lampe d'écran ScreenBar Halo 2</h3>
+            <p class="why">Une barre lumineuse qui se pose sur le haut de l'écran et éclaire le bureau sans se refléter dedans. Elle a aussi un halo à l'arrière pour adoucir le contraste, et une télécommande ronde sans fil qu'on tourne pour régler la lumière. Mes yeux disent merci d'avance. Et bonne nouvelle pour le cockpit : la télécommande a aussi un petit écran.</p>
+            <p class="spec"><b>Le modèle exact</b>ScreenBar Halo 2, vendue sur le site de BenQ. En promo à 152,15 € au lieu de 179 € le 25 novembre.</p>
+            <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="2"></span></div><p>Une longue boîte fine. On dirait une baguette de pain, en plus cher.</p></div>
+            <div class="actions"><a class="btn" href="https://www.benq.eu/fr-fr/lighting/monitor-light/screenbar-halo-2/buy.html" target="_blank" rel="noopener">Voir chez BenQ</a></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RAYON RANGEMENT -->
+  <section class="rayon" id="rayon-rangement">
+    <div class="wrap">
+      <div class="rayon-head">
+        <p class="eyebrow">Rayon</p>
+        <h2>Opération rangement</h2>
+        <p>Un mur à trous, un tableau, deux trousses et une étagère à photos : de quoi transformer mon bureau en poste de commandement au lieu d'un vide-grenier.</p>
+      </div>
+      <div class="grid grid-duo">
+
+        <article class="gift" id="skadis" data-budget="petit">
+          <div class="photo">
+            <img src="img/skadis.jpg" alt="Panneau perforé IKEA SKÅDIS blanc" loading="lazy">
+            <span class="tag">15,00 €</span>
+          </div>
+          <div class="body">
+            <p class="brand">IKEA</p>
+            <h3>Grand panneau perforé SKÅDIS</h3>
+            <p class="why">Un panneau à trous qu'on fixe au mur pour tout y accrocher : ciseaux, câbles, plantes, souvenirs. Mes affaires vont enfin avoir une adresse fixe au lieu de squatter le bureau.</p>
+            <p class="spec"><b>Le modèle exact</b>Le grand : 76 × 56 cm, blanc.</p>
+            <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="3"></span></div><p>Grand mais plat. Ça se fait.</p></div>
+            <div class="actions"><a class="btn" href="https://www.ikea.com/fr/fr/p/skadis-panneau-perfore-blanc-10321618/" target="_blank" rel="noopener">Voir chez IKEA</a></div>
+          </div>
+        </article>
+
+        <article class="gift" id="tableau" data-budget="moyen">
+          <div class="photo">
+            <img src="img/tableau.jpg" alt="Tableau blanc magnétique Amazon Basics avec cadre en aluminium" loading="lazy">
+            <span class="tag">25,49 €</span>
+          </div>
+          <div class="body">
+            <p class="brand">Amazon Basics</p>
+            <h3>Tableau blanc magnétique</h3>
+            <p class="why">Pour noter mes grands projets, mes listes de choses à faire et, soyons honnêtes, surtout pour dessiner des bonshommes pendant les appels. Il est magnétique, donc il fait aussi tableau d'affichage.</p>
+            <p class="spec"><b>Le modèle exact</b>Taille 90 × 60 cm. Livré avec 2 feutres, 6 aimants et une brosse.</p>
+            <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="3"></span></div><p>Plat et rectangulaire, le rêve de tout emballeur.</p></div>
+            <div class="actions"><a class="btn" href="https://www.amazon.fr/dp/B077TD1JRS?th=1" target="_blank" rel="noopener">Voir sur Amazon</a></div>
+          </div>
+        </article>
+
+        <article class="gift" id="trousses" data-budget="petit">
+          <div class="photo">
+            <img src="img/trousse.jpg" alt="Petite trousse rectangulaire noire Waytex" loading="lazy">
+            <span class="tag">2 × 5,95 €</span>
+          </div>
+          <div class="body">
+            <p class="brand">Waytex</p>
+            <h3>Deux petites trousses</h3>
+            <p class="why">Deux, pas une. Une pour les stylos, une pour les câbles et adaptateurs qui traînent au fond de mon sac. Ou une pour les stylos et une pour les autres stylos, on verra.</p>
+            <p class="spec"><b>Le modèle exact</b>Petit format, noir uni. À prendre en 2 exemplaires.</p>
+            <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="1"></span></div><p>Deux petits paquets tout mous.</p></div>
+            <div class="actions"><a class="btn" href="https://www.amazon.fr/dp/B091FWBG2S?th=1" target="_blank" rel="noopener">Voir sur Amazon</a></div>
+          </div>
+        </article>
+
+        <article class="gift" id="mosslanda" data-budget="petit">
+          <div class="photo">
+            <img src="img/mosslanda.jpg" alt="Tablette pour photos IKEA MOSSLANDA blanche, longue et étroite, avec un rebord" loading="lazy">
+            <span class="tag">5,99 €</span>
+          </div>
+          <div class="body">
+            <p class="brand">IKEA</p>
+            <h3>Tablette pour photos MOSSLANDA</h3>
+            <p class="why">Une étagère toute fine avec une petite rainure pour que les cadres tiennent debout sans glisser. On pose les photos dessus, on les change quand on veut, et on ne refait pas un trou dans le mur à chaque fois. Le mur dit merci.</p>
+            <p class="spec"><b>Le modèle exact</b>Blanc, 55 cm de long, 12 cm de profondeur.</p>
+            <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="3"></span></div><p>Une longue planche fine. Impossible de faire croire que c'est autre chose qu'une planche.</p></div>
+            <div class="actions"><a class="btn" href="https://www.ikea.com/fr/fr/p/mosslanda-tablette-pour-photos-blanc-40291766/" target="_blank" rel="noopener">Voir chez IKEA</a></div>
+          </div>
+        </article>
+
+        <article class="gift acc-card span-all" id="accessoires" data-budget="petit">
+          <div class="body">
+            <div class="acc-head">
+              <div style="display:grid;gap:0.75rem">
+                <p class="brand">IKEA · à piocher librement</p>
+                <h3>Accessoires pour le panneau SKÅDIS</h3>
+                <p class="why">Un panneau sans accessoires, c'est un sapin sans boules. Crochets, tablettes, petits pots : tout se clipse en deux secondes. Il n'y en a jamais trop, donc prenez-en autant que vous voulez.</p>
+              </div>
+              <div style="display:grid;gap:0.75rem">
+                <p class="spec"><b>Le modèle exact</b>En blanc, pour aller avec le panneau. Voici mes préférés, mais tout ce qui s'appelle SKÅDIS fera plaisir.</p>
+                <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="3"></span></div><p>Plein de petites pièces. Un sac cadeau et c'est réglé.</p></div>
+              </div>
+            </div>
+            <div class="acc-grid">
+              <a class="acc" href="https://www.ikea.com/fr/fr/p/skadis-accessoire-panneau-perfore-7pieces-blanc-20586420/" target="_blank" rel="noopener">
+                <img src="img/acc-set.jpg" alt="Lot de 7 accessoires SKÅDIS blancs" loading="lazy">
+                <span>Lot de 7 accessoires<small>9,99 €</small></span>
+              </a>
+              <a class="acc" href="https://www.ikea.com/fr/fr/p/skadis-tablette-blanc-00320799/" target="_blank" rel="noopener">
+                <img src="img/acc-tablette.jpg" alt="Tablette SKÅDIS blanche" loading="lazy">
+                <span>Tablette<small>4,00 €</small></span>
+              </a>
+              <a class="acc" href="https://www.ikea.com/fr/fr/p/skadis-recipient-avec-couvercle-blanc-80335909/" target="_blank" rel="noopener">
+                <img src="img/acc-recipient.jpg" alt="Récipient avec couvercle SKÅDIS blanc" loading="lazy">
+                <span>Récipient avec couvercle<small>8,00 €</small></span>
+              </a>
+              <a class="acc" href="https://www.ikea.com/fr/fr/p/skadis-corbeille-de-rangement-lot-de-3-blanc-50517760/" target="_blank" rel="noopener">
+                <img src="img/acc-corbeilles.jpg" alt="Lot de 3 corbeilles de rangement SKÅDIS blanches" loading="lazy">
+                <span>Corbeilles, lot de 3<small>10,00 €</small></span>
+              </a>
+            </div>
+            <div class="actions"><a class="btn ghost" href="https://www.ikea.com/fr/fr/search/?q=skadis" target="_blank" rel="noopener">Tout le rayon SKÅDIS chez IKEA</a></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RAYON CLASSE -->
+  <section class="rayon" id="rayon-classe">
+    <div class="wrap">
+      <div class="rayon-head">
+        <p class="eyebrow">Rayon</p>
+        <h2>La touche classe</h2>
+        <p>Un peu d'élégance au milieu des câbles : une montre pour arriver à l'heure aux repas de famille (enfin, en théorie), un jogging assez chic pour y aller sans avoir l'air de sortir du lit, et une sacoche pour que l'ordinateur voyage en première classe.</p>
+      </div>
+      <div class="grid grid-duo">
+
+        <article class="gift" id="montre" data-budget="gros">
+          <div class="photo">
+            <img src="img/montre.jpg" alt="Montre Fossil Townsman automatique, cadran crème avec mécanisme visible, bracelet en cuir camel" loading="lazy">
+            <span class="tag">228,60 €</span>
+          </div>
+          <div class="body">
+            <p class="brand">Fossil</p>
+            <h3>Montre automatique Townsman, bracelet cuir</h3>
+            <p class="why">Une montre mécanique, sans pile : elle se remonte toute seule grâce aux mouvements du poignet. Enfin une bonne raison de bouger. Il y a même une petite fenêtre sur le cadran pour voir le mécanisme battre. Je vais passer des heures à la regarder, ce qui est un comble pour une montre.</p>
+            <p class="spec"><b>Le modèle exact</b>Bracelet cuir camel, boîtier 44 mm.</p>
+            <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="1"></span></div><p>Petite boîte, gros effet.</p></div>
+            <div class="actions"><a class="btn" href="https://www.amazon.fr/dp/B0DFG97P22?th=1" target="_blank" rel="noopener">Voir sur Amazon</a></div>
+          </div>
+        </article>
+
+        <article class="gift" id="pantalon" data-budget="moyen">
+          <div class="photo">
+            <img src="img/pantalon.jpg" alt="Pantalon de jogging Nike Solo Fleece noir, resserré aux chevilles" loading="lazy">
+            <span class="tag">64,99 €</span>
+          </div>
+          <div class="body">
+            <p class="brand">Nike</p>
+            <h3>Pantalon Solo Fleece resserré aux chevilles</h3>
+            <p class="why">Un jogging, mais en version habillée. Le molleton est tout doux à l'intérieur et assez épais pour ne pas ressembler à un pyjama. Parfait pour le télétravail, les soirées vinyle dans le fauteuil et le repas de Noël, quand on a repris trois fois de la bûche.</p>
+            <p class="spec"><b>Le modèle exact</b>Coloris Total Black/Sail (noir), référence IX1930-001. Pour la taille, demandez-moi l'air de rien.</p>
+            <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="2"></span></div><p>Ça se plie et ça rentre partout. Par contre, tout le monde devinera que c'est un vêtement.</p></div>
+            <div class="actions"><a class="btn" href="https://www.nike.com/fr/t/pantalon-resserre-aux-chevilles-nike-solo-fleece-pour-homme-QdvJN4RO/IX1930-001" target="_blank" rel="noopener">Voir chez Nike</a></div>
+          </div>
+        </article>
+
+        <article class="gift wide span-all" id="sacoche" data-budget="gros">
+          <div class="photo">
+            <img src="img/sacoche.jpg" alt="Sacoche pour ordinateur Tommy Hilfiger noire texturée, avec deux poignées et une bandoulière" loading="lazy">
+            <span class="tag">107,00 €</span>
+          </div>
+          <div class="body">
+            <p class="brand">Tommy Hilfiger</p>
+            <h3>Sacoche pour ordinateur TH Business texturée</h3>
+            <p class="why">Pour arrêter de transporter mon ordinateur coincé entre un pull et un paquet de gâteaux. Elle a deux poignées, une bandoulière qu'on peut enlever et même une bande pour la glisser sur la poignée d'une valise. Avec ça, j'aurai l'air d'aller à une réunion très importante, même quand je vais juste à la bibliothèque.</p>
+            <p class="spec"><b>Le modèle exact</b>Noir, finition texturée, 40 × 29 × 5 cm. En promo à 107 € au lieu de 179,90 € le 26 novembre.</p>
+            <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="2"></span></div><p>Plate et rectangulaire. Et c'est déjà un sac : on peut cacher les autres cadeaux dedans.</p></div>
+            <div class="actions"><a class="btn" href="https://fr.tommy.com/sacoche-pour-ordinateur-th-business-textur%C3%A9e-am0am14733bds" target="_blank" rel="noopener">Voir chez Tommy Hilfiger</a></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RAYON MUSIQUE -->
+  <section class="rayon" id="rayon-musique">
+    <div class="wrap">
+      <div class="rayon-head">
+        <p class="eyebrow">Rayon</p>
+        <h2>Le coin vinyle</h2>
+        <p>Une platine, deux enceintes en bois et un fauteuil pivotant tout droit sorti de 1976 : de quoi écouter des disques comme dans les années 70, sans les pattes d'eph.</p>
+      </div>
+      <div class="grid grid-duo">
+
+        <article class="gift" id="platine" data-budget="gros">
+          <div class="photo">
+            <img src="img/platine.jpg" alt="Platine vinyle Audio-Technica AT-LP60X noire avec couvercle transparent" loading="lazy">
+            <span class="tag">135,99 €</span>
+          </div>
+          <div class="body">
+            <p class="brand">Audio-Technica</p>
+            <h3>Platine vinyle AT-LP60X</h3>
+            <p class="why">Une platine entièrement automatique : on appuie sur un bouton, le bras se pose tout seul sur le disque et revient à la fin. Aucun risque de rayer les vinyles. Je vais enfin pouvoir dire « c'est meilleur en vinyle » avec un air très sérieux.</p>
+            <p class="spec"><b>Le modèle exact</b>Coloris noir, référence AT-LP60XBK.</p>
+            <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="3"></span></div><p>Un carton carré. Interdiction de le secouer pour deviner ce qu'il y a dedans.</p></div>
+            <div class="actions"><a class="btn" href="https://www.fnac.com/Platine-vinyle-Audio-Technica-AT-LP60XBK-platine-vinyle-stereo-a-entrainement-par-courroie-entierement-automatique-Noir/a17706743/w-4" target="_blank" rel="noopener">Voir à la Fnac</a></div>
+          </div>
+        </article>
+
+        <article class="gift" id="enceintes" data-budget="gros">
+          <div class="photo">
+            <img src="img/enceintes.jpg" alt="Paire d'enceintes Edifier R1280DB en bois avec leur télécommande" loading="lazy">
+            <span class="tag">109,00 €</span>
+          </div>
+          <div class="body">
+            <p class="brand">Edifier</p>
+            <h3>Enceintes R1280DB, finition bois</h3>
+            <p class="why">Deux enceintes en bois qui marchent en Bluetooth ou branchées à la platine juste à côté. Elles ont même une télécommande, pour monter le son sans quitter le fauteuil DYVLINGE. Tout est pensé.</p>
+            <p class="spec"><b>Le modèle exact</b>Finition bois, vendues par paire. En promo à 109 € au lieu de 139 € le 26 novembre.</p>
+            <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="3"></span></div><p>Un gros carton bien cubique. Facile à emballer, lourd à porter.</p></div>
+            <div class="actions"><a class="btn" href="https://www.fnac.com/Enceintes-bluetooth-Edifier-R1280DB-Bois-vendues-par-paire/a17585107/w-4" target="_blank" rel="noopener">Voir à la Fnac</a></div>
+          </div>
+        </article>
+
+        <article class="gift wide span-all" id="fauteuil" data-budget="gros" data-envie="4">
+          <div class="photo">
+            <img src="img/dyvlinge.jpg" alt="Fauteuil pivotant IKEA DYVLINGE capitonné noir sur pied étoile chromé" loading="lazy">
+            <span class="tag">149,00 €</span>
+          </div>
+          <div class="body">
+            <p class="brand">IKEA · collection Nytillverkad</p>
+            <h3>Fauteuil pivotant DYVLINGE</h3>
+            <div class="envie"><span class="k">Niveau d'envie</span><span class="hearts" data-level="4"></span><span class="lbl">Très, très envie</span></div>
+            <p class="why">La réédition d'un fauteuil que le catalogue IKEA de 1976 présentait comme « le siège anti-stress ». Rien que pour ça, je le veux. Il pivote, il est moelleux, et il date de la même époque que les vinyles : il deviendra mon poste d'écoute officiel. On pose un disque, on s'assoit, on tourne sur soi-même.</p>
+            <p class="spec"><b>Le modèle exact</b>Revêtement Kelinge noir, celui de la photo. En promo à 149 € au lieu de 189 € le 25 novembre.</p>
+            <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="5"></span></div><p>C'est un fauteuil. Un bonnet de Père Noël posé dessus fera très bien l'affaire.</p></div>
+            <div class="actions"><a class="btn" href="https://www.ikea.com/fr/fr/p/dyvlinge-siege-pivotant-kelinge-noir-00555090/" target="_blank" rel="noopener">Voir chez IKEA</a></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="big">Merci d'avance pour tout. Je promets de jouer la surprise, même si c'est moi qui ai écrit ce site.</p>
+    <p class="small">Prix relevés les 25 et 26 novembre 2026 sur Amazon, IKEA, BenQ, la Fnac, Nike et Tommy Hilfiger. Ils peuvent bouger d'ici Noël, surtout les promos.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Jauges "difficulté d'emballage"
+  document.querySelectorAll('.boxes[data-level]').forEach(function (el) {
+    var lvl = parseInt(el.getAttribute('data-level'), 10) || 0;
+    el.setAttribute('role', 'img');
+    el.setAttribute('aria-label', lvl + ' sur 5');
+    for (var i = 1; i <= 5; i++) {
+      var b = document.createElement('i');
+      if (i <= lvl) b.className = 'on';
+      el.appendChild(b);
+    }
+  });
+
+  // Coeurs "niveau d'envie" (cartes et récap)
+  var HEART = 'M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z';
+  document.querySelectorAll('.hearts[data-level], .mini[data-level]').forEach(function (el) {
+    var lvl = parseInt(el.getAttribute('data-level'), 10) || 0;
+    el.setAttribute('role', 'img');
+    el.setAttribute('aria-label', 'Envie : ' + lvl + ' sur 5');
+    for (var i = 1; i <= 5; i++) {
+      var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      svg.setAttribute('viewBox', '0 0 24 24');
+      svg.setAttribute('aria-hidden', 'true');
+      if (i > lvl) svg.setAttribute('class', 'off');
+      var path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      path.setAttribute('d', HEART);
+      path.setAttribute('fill', 'currentColor');
+      svg.appendChild(path);
+      el.appendChild(svg);
+    }
+  });
+
+  // Filtre par budget
+  var buttons = document.querySelectorAll('.filter button');
+  var count = document.getElementById('count');
+  function apply(f) {
+    var n = 0;
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.f === f)); });
+    document.querySelectorAll('.gift').forEach(function (g) {
+      var ok = f === 'all' || (g.dataset.budget || '').split(' ').indexOf(f) !== -1;
+      g.hidden = !ok;
+      if (ok) n++;
+    });
+    document.querySelectorAll('.rayon').forEach(function (r) {
+      r.hidden = !r.querySelector('.gift:not([hidden])');
+    });
+    count.textContent = n + (n > 1 ? ' cadeaux affichés' : ' cadeau affiché');
+    try { localStorage.setItem('hotte-filtre', f); } catch (e) {}
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { apply(b.dataset.f); }); });
+  var saved = null;
+  try { saved = localStorage.getItem('hotte-filtre'); } catch (e) {}
+  apply(saved && document.querySelector('.filter button[data-f="' + saved + '"]') ? saved : 'all');
+
+  // Neige dans le bandeau
+  var c = document.getElementById('snow');
+  if (!c || !c.getContext) return;
+  var ctx = c.getContext('2d');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var w = 0, h = 0, flakes = [], color = 'rgba(255,255,255,0.7)';
+  function size() {
+    var r = c.getBoundingClientRect();
+    var d = Math.min(window.devicePixelRatio || 1, 2);
+    w = r.width; h = r.height;
+    c.width = Math.round(w * d); c.height = Math.round(h * d);
+    ctx.setTransform(d, 0, 0, d, 0, 0);
+    color = getComputedStyle(document.documentElement).getPropertyValue('--snow').trim() || color;
+    var n = Math.min(160, Math.round(w * h / 7000));
+    flakes = [];
+    for (var i = 0; i < n; i++) {
+      flakes.push({ x: Math.random() * w, y: Math.random() * h, r: Math.random() * 1.8 + 0.6, s: Math.random() * 0.45 + 0.2, d: Math.random() * 6.28 });
+    }
+    draw();
+  }
+  function draw() {
+    ctx.clearRect(0, 0, w, h);
+    ctx.fillStyle = color;
+    for (var i = 0; i < flakes.length; i++) {
+      var f = flakes[i];
+      ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.2832); ctx.fill();
+    }
+  }
+  function tick() {
+    for (var i = 0; i < flakes.length; i++) {
+      var f = flakes[i];
+      f.y += f.s; f.d += 0.012; f.x += Math.sin(f.d) * 0.3;
+      if (f.y > h + 4) { f.y = -4; f.x = Math.random() * w; }
+    }
+    draw();
+    requestAnimationFrame(tick);
+  }
+  size();
+  window.addEventListener('resize', size);
+  if (window.matchMedia) {
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', size);
+  }
+  if (!reduce) requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
