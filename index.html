@@ -614,7 +614,7 @@ footer .small { color: var(--fir-soft); font-size: 0.88rem; }
         <li><span class="art">Article 2</span><p>Les liens mènent au modèle exact, sauf quand la photo porte l'étiquette « Exemple ». Quand une couleur ou une taille est précisée, c'est que j'y tiens vraiment.</p></li>
         <li><span class="art">Article 3</span><p>Les gros cadeaux (la montre, la lampe, la platine, la sacoche) se prêtent très bien à un cadeau à plusieurs. Les cotisations sont ouvertes.</p></li>
         <li><span class="art">Article 4</span><p>Un ticket cadeau est toujours bienvenu. Les chaussettes ne sont pas acceptées comme moyen de paiement.</p></li>
-        <li><span class="art">Article 5</span><p>Les cœurs marquent mes deux plus grosses envies : le clavier et la souris. Si vous hésitez, commencez par là.</p></li>
+        <li><span class="art">Article 5</span><p>Les cœurs donnent mon niveau d'envie, sur 5 : 4 pour le clavier et la souris, 3 pour la platine et les enceintes. Si vous hésitez, commencez par là.</p></li>
         <li><span class="art">Article 6</span><p>Enfin, le plus important : cette liste est une boussole, pas un GPS. Rien ne vous oblige à la suivre. Si une autre idée vous vient, laissez parler votre imagination : les surprises sont les bienvenues.</p></li>
       </ol>
     </div>
@@ -626,6 +626,8 @@ footer .small { color: var(--fir-soft); font-size: 0.88rem; }
         <ul>
           <li class="line"><a href="#clavier">Clavier F75 Max</a><span class="dots"></span><span class="mini" data-level="4"></span><span class="p">×1</span></li>
           <li class="line"><a href="#souris">Souris LOFREE Touch</a><span class="dots"></span><span class="mini" data-level="4"></span><span class="p">×1</span></li>
+          <li class="line"><a href="#platine">Platine vinyle</a><span class="dots"></span><span class="mini" data-level="3"></span><span class="p">×1</span></li>
+          <li class="line"><a href="#enceintes">Enceintes Edifier</a><span class="dots"></span><span class="mini" data-level="3"></span><span class="p">×1</span></li>
           <li class="line"><a href="#tapis">Tapis de découpe</a><span class="dots"></span><span class="p">×1</span></li>
           <li class="line"><a href="#screenbar">Lampe ScreenBar Halo 2</a><span class="dots"></span><span class="p">×1</span></li>
           <li class="line"><a href="#skadis">Panneau SKÅDIS</a><span class="dots"></span><span class="p">×1</span></li>
@@ -636,8 +638,6 @@ footer .small { color: var(--fir-soft); font-size: 0.88rem; }
           <li class="line"><a href="#montre">Montre automatique</a><span class="dots"></span><span class="p">×1</span></li>
           <li class="line"><a href="#pantalon">Pantalon Nike Solo Fleece</a><span class="dots"></span><span class="p">×1</span></li>
           <li class="line"><a href="#sacoche">Sacoche Tommy Hilfiger</a><span class="dots"></span><span class="p">×1</span></li>
-          <li class="line"><a href="#platine">Platine vinyle</a><span class="dots"></span><span class="p">×1</span></li>
-          <li class="line"><a href="#enceintes">Enceintes Edifier</a><span class="dots"></span><span class="p">×1</span></li>
         </ul>
         <hr>
         <ul>
@@ -925,7 +925,7 @@ footer .small { color: var(--fir-soft); font-size: 0.88rem; }
       </div>
       <div class="grid grid-duo">
 
-        <article class="gift" id="platine" data-budget="gros">
+        <article class="gift" id="platine" data-budget="gros" data-envie="3">
           <div class="photo">
             <img src="img/platine.jpg" alt="Platine vinyle Audio-Technica AT-LP60X noire avec couvercle transparent" loading="lazy">
             <span class="tag">135,99 €</span>
@@ -933,6 +933,7 @@ footer .small { color: var(--fir-soft); font-size: 0.88rem; }
           <div class="body">
             <p class="brand">Audio-Technica</p>
             <h3>Platine vinyle AT-LP60X</h3>
+            <div class="envie"><span class="k">Niveau d'envie</span><span class="hearts" data-level="3"></span><span class="lbl">Ça me ferait plaisir</span></div>
             <p class="why">Une platine entièrement automatique : on appuie sur un bouton, le bras se pose tout seul sur le disque et revient à la fin. Aucun risque de rayer les vinyles. Je vais enfin pouvoir dire « c'est meilleur en vinyle » avec un air très sérieux.</p>
             <p class="spec"><b>Le modèle exact</b>Coloris noir, référence AT-LP60XBK.</p>
             <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="3"></span></div><p>Un carton carré. Interdiction de le secouer pour deviner ce qu'il y a dedans.</p></div>
@@ -940,7 +941,7 @@ footer .small { color: var(--fir-soft); font-size: 0.88rem; }
           </div>
         </article>
 
-        <article class="gift" id="enceintes" data-budget="gros">
+        <article class="gift" id="enceintes" data-budget="gros" data-envie="3">
           <div class="photo">
             <img src="img/enceintes.jpg" alt="Paire d'enceintes Edifier R1280DB en bois avec leur télécommande" loading="lazy">
             <span class="tag">109,00 €</span>
@@ -948,6 +949,7 @@ footer .small { color: var(--fir-soft); font-size: 0.88rem; }
           <div class="body">
             <p class="brand">Edifier</p>
             <h3>Enceintes R1280DB, finition bois</h3>
+            <div class="envie"><span class="k">Niveau d'envie</span><span class="hearts" data-level="3"></span><span class="lbl">Ça me ferait plaisir</span></div>
             <p class="why">Deux enceintes en bois qui marchent en Bluetooth ou branchées à la platine juste à côté. Elles ont même une télécommande, pour monter le son sans quitter le canapé. Tout est pensé.</p>
             <p class="spec"><b>Le modèle exact</b>Finition bois, vendues par paire. En promo à 109 € au lieu de 139 € le 26 novembre.</p>
             <div class="wrapmeter"><div class="k">Difficulté d'emballage <span class="boxes" data-level="3"></span></div><p>Un gros carton bien cubique. Facile à emballer, lourd à porter.</p></div>
